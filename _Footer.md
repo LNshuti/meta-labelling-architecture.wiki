@@ -1,0 +1,1 @@
+Recommended Reading: Kai Wu. Sparkline Capital. https://sparklinecapital.files.wordpress.com/2022/01/sparkline-web3.pdf
